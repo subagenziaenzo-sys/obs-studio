@@ -104,5 +104,24 @@ def main():
         sys.exit('Frammenti FFmpeg originali non corrispondenti.')
     dep_script.write_bytes(dep_data.replace(ff_old,ff_new,1).replace(log_old,log_new,1))
     print('Ordine build mbedTLS/FFmpeg corretto, diagnostica configure attivata.')
+    # LuaJIT 2.1: aggiunge la revisione ufficiale mancante al lock delle dipendenze.
+    dep_lock=root/'dependencies-lock.json'
+    dep_spec=json.loads(dep_lock.read_text(encoding='utf-8'))
+    if any(d['name']=='luajit' for d in dep_spec['sources']):
+        sys.exit('LuaJIT gia presente nel lock: verifica necessaria.')
+    dep_spec['sources'].append({'name':'luajit','url':'https://github.com/LuaJIT/LuaJIT.git','commit':'b82d612fe6d4d9901e63cb9fb9d7ddd201b03180','license':'MIT'})
+    dep_lock.write_text(json.dumps(dep_spec,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+    lua_script=root/'scripts/build-luajit.ps1'
+    lua_data=lua_script.read_bytes()
+    marker=b'Write-Host "SWIG: $swigExe"'
+    if lua_data.count(marker)!=1:
+        sys.exit('Script LuaJIT originale non corrispondente.')
+    notice=b"""$luajitLicenseDir = Join-Path $ProjectRoot 'android/app/src/main/assets/licenses/luajit'
+New-Item -ItemType Directory -Force -Path $luajitLicenseDir | Out-Null
+Copy-Item -LiteralPath (Join-Path $upstream 'COPYRIGHT') -Destination (Join-Path $luajitLicenseDir 'COPYRIGHT') -Force
+Write-Host "SWIG: $swigExe"
+"""
+    lua_script.write_bytes(lua_data.replace(marker,notice,1))
+    print('LuaJIT 2.1 aggiunta con commit fissato e licenza inclusa.')
     print(f"Traduzione applicata e verificata: {len(M['files'])} file, {M['literal_changes']} occorrenze.")
 if __name__=='__main__': main()
