@@ -84,5 +84,25 @@ def main():
         sys.exit('Frammento dipendenze originale non corrispondente.')
     dep_script.write_bytes(dep_data.replace(dep_old,dep_new,1))
     print('Correzione recupero dipendenze senza tag applicata; controllo dei commit invariato.')
+    # FFmpeg collega mbedTLS nel test iniziale: costruiscila prima della configurazione.
+    dep_data=dep_script.read_bytes()
+    ff_old=b'if (-not $SkipFFmpeg) {'
+    ff_new=b"""if (-not $SkipFFmpeg) {
+    & (Join-Path $PSScriptRoot 'build-stream-dependencies.ps1') -SdkRoot $SdkRoot
+    foreach ($lib in @('libmbedtls.a','libmbedx509.a','libmbedcrypto.a','libeverest.a','libp256m.a')) {
+        if (-not (Test-Path -LiteralPath (Join-Path $prefix "lib/$lib"))) { throw "FFmpeg prerequisite missing: $lib" }
+    }"""
+    log_old=b'        throw "FFmpeg failed: $($result.log)"'
+    log_new=b"""        $configLog = Join-Path $ProjectRoot 'out/build/ffmpeg-arm64/ffbuild/config.log'
+        if (Test-Path -LiteralPath $configLog) {
+            Copy-Item -LiteralPath $configLog -Destination (Join-Path $logs 'ffmpeg-config.log') -Force
+            Get-Content -LiteralPath $configLog -Tail 100 | Out-Host
+        }
+        throw "FFmpeg failed: $($result.log)"
+"""
+    if dep_data.count(ff_old)!=1 or dep_data.count(log_old)!=1:
+        sys.exit('Frammenti FFmpeg originali non corrispondenti.')
+    dep_script.write_bytes(dep_data.replace(ff_old,ff_new,1).replace(log_old,log_new,1))
+    print('Ordine build mbedTLS/FFmpeg corretto, diagnostica configure attivata.')
     print(f"Traduzione applicata e verificata: {len(M['files'])} file, {M['literal_changes']} occorrenze.")
 if __name__=='__main__': main()
