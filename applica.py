@@ -68,5 +68,21 @@ def main():
         sys.exit('Verifica correzione layout fallita.')
     ui.write_bytes(corrected)
     print('Correzione layout loghi verificata.')
+    # Supporta anche le dipendenze bloccate a un commit senza tag (x264, waveform, HTML).
+    dep_script=root/'scripts/build-dependencies.ps1'
+    dep_data=dep_script.read_bytes()
+    dep_old=b"        Invoke-GitChecked @('clone', '--depth', '1', '--branch', $dependency.tag, $dependency.url, $source) | Out-Host"
+    dep_new=b"""        if ($dependency.PSObject.Properties['tag'] -and $dependency.tag) {
+            Invoke-GitChecked @('clone', '--depth', '1', '--branch', $dependency.tag, $dependency.url, $source) | Out-Host
+        } else {
+            Invoke-GitChecked @('init', $source) | Out-Host
+            Invoke-GitChecked @('-C', $source, 'remote', 'add', 'origin', $dependency.url) | Out-Host
+            Invoke-GitChecked @('-C', $source, 'fetch', '--depth', '1', 'origin', $dependency.commit) | Out-Host
+            Invoke-GitChecked @('-C', $source, 'checkout', '--detach', 'FETCH_HEAD') | Out-Host
+        }"""
+    if dep_data.count(dep_old)!=1:
+        sys.exit('Frammento dipendenze originale non corrispondente.')
+    dep_script.write_bytes(dep_data.replace(dep_old,dep_new,1))
+    print('Correzione recupero dipendenze senza tag applicata; controllo dei commit invariato.')
     print(f"Traduzione applicata e verificata: {len(M['files'])} file, {M['literal_changes']} occorrenze.")
 if __name__=='__main__': main()
