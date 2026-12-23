@@ -1,0 +1,749 @@
+Fundido	Dissolvenza
+Corte	Taglio
+Move Transition	Transizione movimento
+Deslizamiento	Scorrimento
+Diapositiva	Scorrimento laterale
+Desvanecer a color	Dissolvenza a colore
+Luma Wipe	Transizione luminanza
+Pantalla desbloqueada	Schermo sbloccato
+Escritorio (Qt)	Desktop (Qt)
+Compose KMP (Nativo)	Compose KMP (nativo)
+Transmisión o grabación activa	Diretta o registrazione in corso
+La interfaz $label corre en un proceso independiente sin Flutter. 	L’interfaccia $label usa un processo indipendente da Flutter. 
+Si cambiás ahora, se detendrá la transmisión/grabación actual.\n\n	Cambiando ora, la diretta o registrazione in corso verrà interrotta.\n\n
+¿Deseás detenerla y abrir $label?	Vuoi interromperla e aprire $label?
+Cancelar	Annulla
+Detener e ir a $label	Interrompi e apri $label
+No se pudo abrir $label: $error	Impossibile aprire $label: $error
+Preparar escena	Prepara scena
+1. Prepara las fuentes. 2. Configura el destino en Emisión. 3. Comprueba el video y el audio antes de iniciar. La cámara usa 720p30; se conserva el lienzo actual.	1. Prepara le sorgenti. 2. Configura la destinazione in Diretta. 3. Controlla video e audio prima di iniziare. La fotocamera usa 720p30; il quadro video corrente resta invariato.
+Crear Cámara + Micrófono	Crea Fotocamera + Microfono
+Crear Pantalla + Cámara + Micrófono	Crea Schermo + Fotocamera + Microfono
+Crear escena vacía	Crea scena vuota
+Escena preparada. Revisa los permisos y configura el destino en Emisión.	Scena pronta. Controlla i permessi e configura la destinazione in Diretta.
+No se pudo preparar la escena	Impossibile preparare la scena
+Nueva escena	Nuova scena
+Nombre de la escena	Nome della scena
+Escena ${_state.scenes.length + 1}	Scena ${_state.scenes.length + 1}
+Crear	Crea
+Renombrar escena	Rinomina scena
+Nuevo nombre	Nuovo nome
+Renombrar	Rinomina
+Escena renombrada a "$next"	Scena rinominata in "$next"
+Eliminar escena	Elimina scena
+¿Seguro que querés eliminar la escena "$sceneName"?	Vuoi davvero eliminare la scena "$sceneName"?
+Eliminar	Elimina
+Escena "$sceneName" eliminada	Scena "$sceneName" eliminata
+Fuente "$created" agregada	Sorgente "$created" aggiunta
+Vista previa OBS PC...	Anteprima OBS PC...
+Vista previa no disponible	Anteprima non disponibile
+La fuente Pantalla necesita autorización	La sorgente Schermo richiede autorizzazione
+Esperando permiso	In attesa del permesso
+Activar pantalla	Attiva schermo
+EN VIVO	DIRETTA
+Iniciando libobs...	Avvio di libobs...
+Escritorio	Desktop
+Modo Directo Seguro (Bloquear pantalla)	Modalità diretta sicura (blocca schermo)
+Director Deck en Vivo	Regia in diretta
+Conectado a OBS de PC (${_state.pcRemoteHost})	Collegato a OBS su PC (${_state.pcRemoteHost})
+Conectar a OBS Studio de PC (Escenas, Audio, Filtros y Ajustes)	Collega OBS Studio su PC (scene, audio, filtri e impostazioni)
+Control Remoto Web / WS v5 (QR)	Controllo remoto web / WS v5 (QR)
+Ajustes	Impostazioni
+Conectado a OBS Studio de PC	Collegato a OBS Studio su PC
+Desconectado de OBS PC · Volviste al celular	Disconnesso da OBS PC · Regia sul dispositivo
+Recibiendo vista previa HD de OBS PC...	Ricezione anteprima HD da OBS PC...
+Conectando vista previa GPU...	Connessione anteprima GPU...
+Cargando motor libobs directo...	Caricamento motore libobs nativo...
+Programa	Programma
+Sin asignar	Non assegnato
+Moscas	Loghi in sovrimpressione
+Sin video Stinger seleccionado	Nessun video Stinger selezionato
+Transiciones de escena	Transizioni di scena
+Archivo de video Stinger (MP4 / WebM / MOV)	File video Stinger (MP4 / WebM / MOV)
+Video: $stingerName (Cambiar…)	Video: $stingerName (Cambia…)
+Seleccionar video Stinger…	Seleziona video Stinger…
+Punto de transición: ${stingerPoint.round()} ms	Punto di transizione: ${stingerPoint.round()} ms
+Duración: ${duration.round()} ms	Durata: ${duration.round()} ms
+Transición activa: ${_state.transitionName}	Transizione attiva: ${_state.transitionName}
+Aplicar transición	Applica transizione
+Ningún archivo seleccionado	Nessun file selezionato
+Mosca global ${slot.index + 1}	Logo globale ${slot.index + 1}
+Mosca ${slot.index + 1} limpiada	Logo ${slot.index + 1} rimosso
+Quitar	Rimuovi
+Fuente OBS existente	Sorgente OBS esistente
+Archivo: $fileLabel (Cambiar…)	File: $fileLabel (Cambia…)
+Cargar imagen o video (PNG / MP4)…	Carica immagine o video (PNG / MP4)…
+Visible en Programa	Visibile in Programma
+Centro X	Centro X
+Centro Y	Centro Y
+Ancho	Larghezza
+Alto	Altezza
+Mosca ${slot.index + 1} guardada (sincronizada con Escritorio)	Logo ${slot.index + 1} salvato (sincronizzato con Desktop)
+Guardar Mosca	Salva logo
+EN VIVO ($totalLive)	DIRETTA ($totalLive)
+Iniciar emisión	Avvia diretta
+Detener grab.	Ferma reg.
+Iniciar grab.	Avvia reg.
+Detener Búfer Repetición	Ferma buffer replay
+Iniciar Búfer Repetición (30s)	Avvia buffer replay (30 s)
+Búfer de repetición (30s) activo	Buffer replay (30 s) attivo
+Búfer detenido	Buffer fermato
+Guardar clip instantáneo (30s)	Salva clip istantanea (30 s)
+Clip de repetición guardado en MP4	Clip replay salvata in MP4
+No se pudo guardar clip	Impossibile salvare la clip
+Modo Estudio (Doble vista)	Modalità studio (doppia vista)
+Escenas	Scene
+Fuentes	Sorgenti
+Paneles	Pannelli
+Gráficos	Grafiche
+Cargando colección de escenas...	Caricamento raccolta scene...
+Escena	Scena
+Renombrar escena actual	Rinomina scena corrente
+Eliminar escena actual	Elimina scena corrente
+Colección	Raccolta
+No hay fuentes en esta escena	Nessuna sorgente in questa scena
+Ocultar	Nascondi
+Mostrar	Mostra
+Desbloquear posición	Sblocca posizione
+Bloquear posición	Blocca posizione
+Propiedades	Proprietà
+Filtros	Filtri
+Subir capa	Porta avanti
+Bajar capa	Porta indietro
+Ajustar a la pantalla	Adatta allo schermo
+Quitar de la escena	Rimuovi dalla scena
+Agregar fuente	Aggiungi sorgente
+No hay pistas de audio activas	Nessuna traccia audio attiva
+Audio avanzado (Monitor / Sync / Balance)	Audio avanzato (monitoraggio / sinc. / bilanciamento)
+Filtros de audio	Filtri audio
+Activar audio	Attiva audio
+Silenciar	Disattiva audio
+Saludar	Saluta
+Feliz	Felice
+Victoria	Vittoria
+Aplaudir	Applaudi
+Pensar	Pensa
+Bailar	Balla
+Brillos	Scintille
+Estrellas	Stelle
+Lágrimas	Lacrime
+Capa	Livello
+Completo	Intero
+Busto	Busto
+Primer Plano	Primo piano
+Gestos rápidos (1 toque)	Gesti rapidi (1 tocco)
+Expresiones Live2D (Toggle)	Espressioni Live2D (interruttori)
+Encuadre de cámara VTuber	Inquadratura fotocamera VTuber
+Encuadre: ${f.$2}	Inquadratura: ${f.$2}
+Volver	Indietro
+Nuevo	Nuovo
+Atrás	Indietro
+Adelante	Avanti
+Recargar	Ricarica
+Móvil	Mobile
+Editar panel	Modifica pannello
+Reducir	Riduci
+Pantalla completa	Schermo intero
+Cargando Mozilla Firefox (GeckoView)...	Caricamento Mozilla Firefox (GeckoView)...
+No tenés paneles de navegador guardados	Nessun pannello browser salvato
+Agregá YouTube Studio, Facebook, Twitch o tu chat (sincronizados con Escritorio y con motor Firefox GeckoView).	Aggiungi YouTube Studio, Facebook, Twitch o la chat (sincronizzati con Desktop, motore Firefox GeckoView).
+Agregar panel navegador	Aggiungi pannello browser
+Nuevo panel navegador	Nuovo pannello browser
+Editar panel navegador	Modifica pannello browser
+Panel eliminado	Pannello eliminato
+Nombre del panel (ej. YouTube, Chat, Facebook)	Nome pannello (es. YouTube, Chat, Facebook)
+URL (ej. https://studio.youtube.com)	URL (es. https://studio.youtube.com)
+Modo Escritorio (PC)	Modalità Desktop (PC)
+Recomendado para YouTube Studio y paneles web	Consigliato per YouTube Studio e pannelli web
+Completa nombre y URL	Inserisci nome e URL
+Panel guardado (sincronizado con Escritorio)	Pannello salvato (sincronizzato con Desktop)
+Guardar panel	Salva pannello
+Ajustes guardados en el perfil OBS	Impostazioni salvate nel profilo OBS
+Error al guardar ajustes	Errore durante il salvataggio delle impostazioni
+Ajustes OBS PC (${widget.state.pcRemoteHost})	Impostazioni OBS PC (${widget.state.pcRemoteHost})
+Ajustes de OBS Studio	Impostazioni di OBS Studio
+Guardando...	Salvataggio...
+Aplicar	Applica
+Emisión	Diretta
+Salida	Uscita
+Plataforma de transmisión	Piattaforma di streaming
+Servidor (RTMP / RTMPS / SRT / RIST / WHIP)	Server (RTMP / RTMPS / SRT / RIST / WHIP)
+Clave de transmisión (Stream Key)	Chiave di streaming (Stream Key)
+Reconexión automática	Riconnessione automatica
+Reintenta automáticamente si cae la red	Riprova automaticamente se cade la connessione
+Codificador de video por hardware	Codificatore video hardware
+Bitrate de video	Bitrate video
+Bitrate de audio (AAC)	Bitrate audio (AAC)
+Formato de grabación	Formato di registrazione
+MP4 Híbrido	MP4 ibrido
+Pistas de audio de la grabación	Tracce audio della registrazione
+Pista ${i + 1}	Traccia ${i + 1}
+FLV solo admite la Pista 1.	FLV supporta solo la traccia 1.
+Activa varias pistas para grabar mezclas independientes. Asigna las fuentes desde Audio > Audio avanzado.	Attiva più tracce per registrare mix indipendenti. Assegna le sorgenti da Audio > Audio avanzato.
+Carpeta de grabaciones	Cartella registrazioni
+Elegir carpeta	Scegli cartella
+1080p Horizontal (1920×1080)	1080p orizzontale (1920×1080)
+720p Horizontal (1280×720)	720p orizzontale (1280×720)
+Controlador gráfico activo	Driver grafico attivo
+Sin datos del motor gráfico	Nessun dato del motore grafico
+No se pudo abrir el selector de controlador gráfico.	Impossibile aprire il selettore del driver grafico.
+Cambiar controlador gráfico	Cambia driver grafico
+OBS se reinicia para aplicar el controlador seleccionado.	OBS si riavvia per applicare il driver selezionato.
+Detené la transmisión/grabación para aplicar cambios de resolución o FPS en vivo.	Interrompi diretta/registrazione per modificare risoluzione o FPS.
+Resolución de lienzo (Base)	Risoluzione quadro video (base)
+Resolución de salida (Stream / Grabación)	Risoluzione di uscita (diretta / registrazione)
+Fotogramas por segundo (FPS)	Fotogrammi al secondo (FPS)
+Perfil activo en OBS Studio de PC	Profilo attivo in OBS Studio su PC
+Frecuencia de muestreo de audio	Frequenza di campionamento audio
+Canales de audio	Canali audio
+Estéreo	Stereo
+Instala el runtime ARM64 para recibir fuentes NDI por red. Selecciona libndi.so o un ZIP, AAR o APK que la incluya.	Installa il runtime ARM64 per ricevere sorgenti NDI in rete. Seleziona libndi.so oppure un file ZIP, AAR o APK che lo contenga.
+Instalando NDI…	Installazione NDI…
+Instalar runtime NDI	Installa runtime NDI
+Tema de OBS Studio (sincronizado con Escritorio)	Tema di OBS Studio (sincronizzato con Desktop)
+Interfaz predeterminada al abrir OBS	Interfaccia predefinita all’avvio
+Conexión OBS Studio de PC (${widget.state.pcRemoteHost})	Connessione OBS Studio su PC (${widget.state.pcRemoteHost})
+Conectar a OBS Studio de PC (Wi-Fi)	Collega OBS Studio su PC (Wi-Fi)
+Control Remoto Web (QR Wi-Fi)	Controllo remoto web (QR Wi-Fi)
+Mostrar / ocultar Overlay Flotante	Mostra / nascondi overlay flottante
+Chat Flotante (Modo Gaming)	Chat flottante (modalità gaming)
+Vista Flotante PiP (Programa / Cámara)	Vista flottante PiP (Programma / Fotocamera)
+Cambiar ahora a Compose KMP (Nativo)	Passa ora a Compose KMP (nativo)
+Cambiar ahora a modo Escritorio (Qt independiente)	Passa ora a Desktop (Qt indipendente)
+Estado del motor (Proceso independiente)	Stato motore (processo indipendente)
+Arquitectura: libobs directo (Qt6 apagado · 0 MB Qt)	Architettura: libobs nativo (Qt6 spento · 0 MB Qt)
+Batería:	Batteria:
+Escena activa: ${st.activeScene}	Scena attiva: ${st.activeScene}
+Pausar vista previa principal	Sospendi anteprima principale
+Ahorra GPU, batería y calor (emisión y grabación siguen activas)	Riduce carico GPU, consumo e calore (diretta e registrazione restano attive)
+Atenuar brillo al mínimo (OLED negro)	Riduci luminosità al minimo (OLED nero)
+Ideal para eventos largos en trípode o bolsillo	Ideale per eventi lunghi su treppiede o in tasca
+Manteniendo... soltá para cancelar	Tieni premuto... rilascia per annullare
+Mantener pulsado 1.2 s para desbloquear	Tieni premuto 1,2 s per sbloccare
+No se pudo instalar el runtime NDI.	Impossibile installare il runtime NDI.
+Sin respuesta del cliente PC	Nessuna risposta dal client PC
+Error de acción PC	Errore comando PC
+Pegá la URL del servidor de TikTok LIVE Studio	Incolla l’URL server di TikTok LIVE Studio
+Cerrar	Chiudi
+DETENER EN VIVO	FERMA DIRETTA
+TRANSMITIR	AVVIA DIRETTA
+DETENER GRAB.	FERMA REG.
+GRABAR	REGISTRA
+ESTUDIO: ON	STUDIO: ON
+ESTUDIO: OFF	STUDIO: OFF
+TRANSICIÓN	TRANSIZIONE
+No hay escenas disponibles.	Nessuna scena disponibile.
+PROGRAMA	PROGRAMMA
+VISTA PREVIA	ANTEPRIMA
+AUDIO RÁPIDO	AUDIO RAPIDO
+Izquierda	Sinistra
+Derecha	Destra
+Arriba	Alto
+Abajo	Basso
+No se pudo aplicar. Comprueba que la fuente siga disponible y desbloqueada.	Impossibile applicare. Verifica che la sorgente sia disponibile e sbloccata.
+Vista previa de ${widget.source.name}	Anteprima di ${widget.source.name}
+Recortar · ${widget.source.name}	Ritaglia · ${widget.source.name}
+Listo	Fatto
+Desbloquea la fuente para recortarla.	Sblocca la sorgente per ritagliarla.
+La fuente no entrega video. Actívala desde Fuentes. Para Pantalla, autoriza la captura.	La sorgente non trasmette video. Attivala da Sorgenti. Per Schermo, autorizza la cattura.
+Borde	Bordo
+Paso: $step px	Passo: $step px
+Reducir ${labels[edge]}	Riduci ${labels[edge]}
+Aumentar ${labels[edge]}	Aumenta ${labels[edge]}
+Rotación	Rotazione
+Quitar recorte	Rimuovi ritaglio
+Volver al inicial	Ripristina iniziale
+Transmitir / Multistreaming	Diretta / Multistreaming
+Destino	Destinazione
+Seleccioná una o varias plataformas para transmitir en simultáneo (sincronizado con Escritorio):	Seleziona una o più piattaforme per trasmettere in simultanea (sincronizzato con Desktop):
+Principal · ${_friendlyPlatform(cfg.platform)}	Principale · ${_friendlyPlatform(cfg.platform)}
+Sin servidor configurado (toca editar)	Nessun server configurato (tocca Modifica)
+Salida Vertical (Reels / TikTok / Shorts)	Uscita verticale (Reels / TikTok / Shorts)
+No configurada (toca editar para configurar)	Non configurata (tocca Modifica)
+Todas las transmisiones detenidas	Tutte le dirette interrotte
+Detener todo	Interrompi tutto
+Transmitiendo en $started destino(s)	In diretta su $started destinazioni
+Selecciona al menos un destino inactivo	Seleziona almeno una destinazione inattiva
+Conectando...	Connessione...
+INICIAR SELECCIONADOS	AVVIA SELEZIONATI
+Editar	Modifica
+Detener	Interrompi
+Iniciar solo este	Avvia solo questa
+Emisión principal	Diretta principale
+Clave de emisión	Chiave di streaming
+Guardar	Salva
+Agregar destino Multistream	Aggiungi destinazione multistream
+Editar destino	Modifica destinazione
+Nombre (ej. YouTube, Kick)	Nome (es. YouTube, Kick)
+Formato Vertical 9:16	Formato verticale 9:16
+Salida Vertical 9:16	Uscita verticale 9:16
+Escena de la salida vertical	Scena dell’uscita verticale
+Seguir Programa	Segui Programma
+No se pudo guardar la salida vertical.	Impossibile salvare l’uscita verticale.
+Agregar fuente a la escena	Aggiungi sorgente alla scena
+Buscar fuente (Cámara, Imagen, Video, Navegador...)	Cerca sorgente (fotocamera, immagine, video, browser...)
+Usa un VST2 compilado para Android ARM64 (.so). Los plugins VST3 y DLL de escritorio no se pueden cargar en Android.	Usa un VST2 compilato per Android ARM64 (.so). I plugin VST3 e DLL desktop non si possono caricare su Android.
+Elige el ZIP completo del modelo para conservar texturas y archivos relacionados.	Scegli lo ZIP completo del modello per conservare texture e file collegati.
+Elegir	Scegli
+Propiedades · $sourceName	Proprietà · $sourceName
+Filtro · $filterName	Filtro · $filterName
+Esta fuente/filtro no tiene propiedades editables.	Questa sorgente/filtro non ha proprietà modificabili.
+No se pudo aplicar el cambio	Impossibile applicare la modifica
+Filtro copiado	Filtro copiato
+Filtros · $sourceName	Filtri · $sourceName
+Pegar filtro	Incolla filtro
+Agregar filtro	Aggiungi filtro
+Esta fuente aún no tiene filtros.	Questa sorgente non ha ancora filtri.
+Ajustar filtro	Regola filtro
+Acciones del filtro	Azioni filtro
+Subir	Sposta su
+Bajar	Sposta giù
+Copiar	Copia
+Duplicar	Duplica
+Restablecer valores	Ripristina valori
+Ingresá la IP de tu PC (ej. 192.168.1.50).	Inserisci l’IP del PC (es. 192.168.1.50).
+No se pudo conectar al OBS Studio del PC.	Impossibile collegarsi a OBS Studio sul PC.
+Conectado a OBS de PC	Collegato a OBS su PC
+Conectar a OBS Studio de PC	Collega OBS Studio su PC
+Al conectarte, las escenas, fuentes, mezclador de audio, modo estudio, filtros (comunes y de PC) y ajustes de tu OBS de PC aparecerán directamente dentro de OBS Studio en tu celular.	Dopo il collegamento, scene, sorgenti, mixer audio, modalità studio, filtri (comuni e PC) e impostazioni di OBS PC saranno disponibili direttamente sul dispositivo.
+En el PC: OBS Studio → Herramientas → Ajustes del servidor WebSocket → Habilitar servidor WebSocket (puerto 4455).	Sul PC: OBS Studio → Strumenti → Impostazioni server WebSocket → Abilita server WebSocket (porta 4455).
+IP o host del PC	IP o host del PC
+Puerto	Porta
+Contraseña WebSocket (opcional)	Password WebSocket (facoltativa)
+Desconectar y volver al celular	Disconnetti e torna al dispositivo
+Reconectar	Riconnetti
+Conectar	Connetti
+Recortar	Ritaglia
+Deshacer edición	Annulla modifica
+Rehacer edición	Ripeti modifica
+Desbloquear	Sblocca
+Bloquear	Blocca
+Ajustar	Adatta
+Centrar	Centra
+Estirar	Estendi
+Espejo H	Specchia H
+Espejo V	Specchia V
+Rotar 90°	Ruota 90°
+Recortar con los dedos	Ritaglia con le dita
+Restablecer	Ripristina
+Deseleccionar	Deseleziona
+Centro	Centro
+Izq ${((0.5 - balance) * 200).round()}%	Sin ${((0.5 - balance) * 200).round()}%
+Der ${((balance - 0.5) * 200).round()}%	Des ${((balance - 0.5) * 200).round()}%
+Audio avanzado · ${channel.name}	Audio avanzato · ${channel.name}
+Monitoreo de audio	Monitoraggio audio
+La monitorización de audio no está disponible en Android.	Il monitoraggio audio non è disponibile su Android.
+Asignar a pistas de audio	Assegna alle tracce audio
+La emisión directa usa la Pista 1. Las pistas seleccionadas para grabar se configuran en Ajustes > Salida.	La diretta usa la traccia 1. Configura le tracce per registrare in Impostazioni > Uscita.
+Retraso de sincronización (Sync Offset)	Ritardo di sincronizzazione (Sync Offset)
+Balance L / R	Bilanciamento L / R
+Estadísticas de OBS Studio	Statistiche di OBS Studio
+FPS actuales	FPS correnti
+Tiempo medio de render	Tempo medio di rendering
+Lienzo base	Quadro video base
+Colección activa	Raccolta attiva
+Emisión en vivo	Diretta
+Inactiva	Inattiva
+Bitrate real de subida	Bitrate effettivo in uscita
+Fotogramas perdidos (Red)	Fotogrammi persi (rete)
+Fotogramas retrasados (Render)	Fotogrammi in ritardo (render)
+Fotogramas omitidos (Codif.)	Fotogrammi saltati (codifica)
+Grabación	Registrazione
+Búfer de Repetición (30s)	Buffer replay (30 s)
+ACTIVO	ATTIVO
+Inactivo	Inattivo
+RAM usada del sistema	RAM di sistema utilizzata
+Sin dato	Dato non disponibile
+OBS · memoria PSS del proceso	OBS · memoria PSS del processo
+Heap Java · RAM libre del sistema	Heap Java · RAM di sistema libera
+Dispositivo	Dispositivo
+Colecciones de escenas	Raccolte di scene
+Colección vacía	Raccolta vuota
+Elegir plantilla	Scegli modello
+Nueva colección de escenas	Nuova raccolta di scene
+Nombre de la colección	Nome della raccolta
+Colección "$created" creada	Raccolta "$created" creata
+No se pudo crear	Impossibile creare
+Nueva	Nuova
+Renombrar colección	Rinomina raccolta
+Colección renombrada a "$renamed"	Raccolta rinominata in "$renamed"
+No se pudo renombrar la colección	Impossibile rinominare la raccolta
+Colección activa: ${col.name}	Raccolta attiva: ${col.name}
+Error al cambiar colección	Errore nel cambio raccolta
+No se pudo leer el estado de los gráficos.	Impossibile leggere lo stato delle grafiche.
+No se pudo aplicar el control.	Impossibile applicare il comando.
+Marcador en vivo	Tabellone in diretta
+Equipo local	Squadra di casa
+Equipo visita	Squadra ospite
+Torneo	Torneo
+Periodo	Periodo
+Local	Casa
+Visita	Ospite
+Aplicar nombres	Applica nomi
+Pausar reloj	Pausa cronometro
+Iniciar reloj	Avvia cronometro
+Reiniciar reloj	Azzera cronometro
+Sin logo	Senza logo
+Logo cargado	Logo caricato
+Elegir logo $team	Scegli logo $team
+Quitar logo $team	Rimuovi logo $team
+Restar punto	Sottrai punto
+Sumar punto	Aggiungi punto
+Lower Third	Sottopancia
+Etiqueta	Etichetta
+Título / nombre	Titolo / nome
+Subtítulo	Sottotitolo
+Aplicar y mostrar	Applica e mostra
+Guardar preset	Salva preset
+Contador / cronómetro	Contatore / cronometro
+Cronómetro	Cronometro
+Cuenta regresiva	Conto alla rovescia
+Modo	Modalità
+Duración (min)	Durata (min)
+Texto / etiqueta	Testo / etichetta
+Aplicar ajustes	Applica impostazioni
+Pausar	Pausa
+Iniciar	Avvia
+Reiniciar	Riavvia
+Biblia	Bibbia
+Libro	Libro
+Capítulo	Capitolo
+Versículo	Versetto
+Hasta	Fino a
+Anterior	Precedente
+Siguiente	Successivo
+Mostrar pasaje	Mostra brano
+Buscar texto o referencia	Cerca testo o riferimento
+Buscar en la Biblia	Cerca nella Bibbia
+GRÁFICOS EN VIVO	GRAFICHE IN DIRETTA
+Actualizar estado	Aggiorna stato
+Marcador	Tabellone
+Conectado a OBS Studio de PC (${res.host}:${res.port})	Collegato a OBS Studio su PC (${res.host}:${res.port})
+En tu PC: OBS Studio → Herramientas → Ajustes del servidor WebSocket → Habilitar servidor WebSocket (puerto 4455).	Sul PC: OBS Studio → Strumenti → Impostazioni server WebSocket → Abilita server WebSocket (porta 4455).
+Mostrar/ocultar	Mostra/nascondi
+Lower Third AL AIRE	Sottopancia IN ONDA
+Lower Third Oculto	Sottopancia nascosto
+Etiqueta (ej. EN VIVO / PASTOR)	Etichetta (es. DIRETTA / OSPITE)
+Título principal	Titolo principale
+Subtítulo / Cargo	Sottotitolo / Ruolo
+Lower Third actualizado	Sottopancia aggiornato
+Aplicar y Mostrar	Applica e mostra
+Preset guardado	Preset salvato
+Presets guardados	Preset salvati
+(Sin título)	(Senza titolo)
+Iglesia Pro	Chiesa Pro
+Libro ${bb.book + 1}	Libro ${bb.book + 1}
+Buscar cita o palabra (ej. Juan 3:16, amor)	Cerca citazione o parola (es. Giovanni 3:16, amore)
+Cuenta atrás	Conto alla rovescia
+Etiqueta (ej. Comenzamos en)	Etichetta (es. Iniziamo tra)
+Pausar Reloj	Pausa cronometro
+Iniciar Reloj	Avvia cronometro
+Actualizar nombres / periodo	Aggiorna nomi / periodo
+Título / Ticker AL AIRE	Titolo / ticker IN ONDA
+Título / Ticker Oculto	Titolo / ticker nascosto
+Título	Titolo
+Cinta / Ticker deslizante	Nastro / ticker scorrevole
+Aplicar y Lanzar al Aire	Applica e manda in onda
+Más	Altro
+Qt Escritorio	Qt Desktop
+Cambiando a $label...	Passaggio a $label...
+Fuente añadida: ${res.name.ifEmpty { entry.name }}	Sorgente aggiunta: ${res.name.ifEmpty { entry.name }}
+Error al añadir	Errore durante l’aggiunta
+Ajustes aplicados en OBS PC	Impostazioni applicate su OBS PC
+Ajustes guardados	Impostazioni salvate
+La interfaz $label corre en un proceso independiente. Si cambiás ahora, se detendrá la transmisión o grabación actual.\n\n¿Deseás detenerla y abrir $label?	L’interfaccia $label usa un processo indipendente. Cambiando ora, la diretta o registrazione verrà interrotta.\n\nVuoi interromperla e aprire $label?
+Mosca ${slot.index + 1} activada en Programa	Logo ${slot.index + 1} attivo in Programma
+Mosca ${slot.index + 1} ocultada	Logo ${slot.index + 1} nascosto
+No se pudo cambiar Mosca ${slot.index + 1}	Impossibile cambiare logo ${slot.index + 1}
+Vista previa OBS PC	Anteprima OBS PC
+Recibiendo vista previa de OBS PC...	Ricezione anteprima da OBS PC...
+Captura cancelada. Puedes reintentar.	Cattura annullata. Puoi riprovare.
+No se pudo activar la captura.	Impossibile attivare la cattura.
+Cambiar UI	Cambia interfaccia
+Bloquear pantalla (Modo Directo Seguro)	Blocca schermo (diretta sicura)
+Controlar OBS de PC	Controlla OBS su PC
+Paneles Web	Pannelli web
+Chat Flotante	Chat flottante
+Cargando OBS nativo (Cero Flutter / Cero Qt)...	Caricamento OBS nativo (senza Flutter / Qt)...
+Moscas:	Loghi:
+Configurar Mosca	Configura logo
+Parar REC	Ferma REC
+Transición	Transizione
+Modo Estudio	Modalità studio
+Escenas (${state.scenes.size})	Scene (${state.scenes.size})
+Ajustes avanzados de audio	Impostazioni audio avanzate
+Rendimiento y Temperatura	Prestazioni e temperatura
+Modo Frío activado (preview 15 FPS · cámara 720p@30 · pantalla máx 30 FPS)	Risparmio termico attivo (anteprima 15 FPS · fotocamera 720p@30 · schermo max 30 FPS)
+Modo Frío desactivado	Risparmio termico disattivo
+Modo Frío (Ahorro térmico)	Modalità ECO (risparmio termico)
+Activo · cámara 720p@30, pantalla 30 FPS, preview 15 FPS	Attivo · fotocamera 720p@30, schermo 30 FPS, anteprima 15 FPS
+Reduce calor de cámara ISP, GPU y captura de pantalla	Riduce il calore di fotocamera ISP, GPU e cattura schermo
+Modo Frío activado	Modalità ECO attiva
+Controlador Gráfico y ADPF	Driver grafico e ADPF
+Cambiar entre OpenGL ES nativo y Vulkan (ANGLE) + ADPF	Passa tra OpenGL ES nativo e Vulkan (ANGLE) + ADPF
+Producción en Vivo	Produzione in diretta
+Preparación: fuentes → destino → comprobación → inicio	Preparazione: sorgenti → destinazione → controllo → avvio
+Cámara 720p30; conserva el lienzo y los destinos actuales	Fotocamera 720p30; conserva quadro video e destinazioni correnti
+Escena preparada. Revisa los permisos y el destino en Ajustes de Emisión.	Scena pronta. Controlla i permessi e la destinazione nelle impostazioni di diretta.
+Crear, elegir y renombrar colecciones	Crea, scegli e rinomina raccolte
+Control VTuber	Controllo VTuber
+Gestos, expresiones y encuadre	Gesti, espressioni e inquadratura
+Modo Directo Seguro (Bloqueo)	Diretta sicura (blocco)
+Bloquea toques, pausa vista previa y atenúa brillo para eventos largos	Blocca i tocchi, sospende l’anteprima e riduce la luminosità per eventi lunghi
+Multistreaming y Vertical 9:16	Multistreaming e verticale 9:16
+Transmite a varios RTMP + TikTok/Shorts a la vez	Trasmetti a più RTMP + TikTok/Shorts in contemporanea
+Paneles Personalizados (Firefox)	Pannelli personalizzati (Firefox)
+Logotipos en Esquina (Moscas 1–4)	Loghi in sovrimpressione (1–4)
+Configura logos PNG/GIF/MP4 sobre el Programa	Configura loghi PNG/GIF/MP4 sul Programma
+Overlay sobre juegos con click-through	Overlay sui giochi con passaggio dei tocchi
+Botón Flotante de Escenas	Pulsante flottante scene
+Control rápido fuera de la app	Controllo rapido fuori dall’app
+Monitor flotante nativo sobre juegos o apps	Monitor flottante nativo su giochi o app
+Controlar OBS Studio de PC	Controlla OBS Studio su PC
+Escenas, fuentes, vista previa y filtros del PC por Wi-Fi	Scene, sorgenti, anteprima e filtri del PC via Wi-Fi
+Control Remoto Web (QR)	Controllo remoto web (QR)
+Controla OBS desde otro celular o PC	Controlla OBS da un altro telefono o PC
+Ajustes de Stream / Video / Encoder	Impostazioni diretta / video / codificatore
+Cambiar interfaz	Cambia interfaccia
+Cambiar a Flutter Studio	Passa a Flutter Studio
+Interfaz móvil Flutter	Interfaccia mobile Flutter
+Cambiar a Qt Escritorio	Passa a Qt Desktop
+Interfaz clásica completa de OBS PC	Interfaccia classica completa di OBS PC
+Fuentes (${localList.size}) · Arrastrá ≡	Sorgenti (${localList.size}) · Trascina ≡
+Añadir	Aggiungi
+Arrastrar capa	Trascina livello
+Añadir fuente OBS	Aggiungi sorgente OBS
+Escena nueva	Nuova scena
+Ajustes OBS PC ($pcRemoteHost)	Impostazioni OBS PC ($pcRemoteHost)
+Carpeta de grabaciones en PC	Cartella registrazioni su PC
+Transmisión Principal (RTMP / SRT / RIST / WHIP)	Diretta principale (RTMP / SRT / RIST / WHIP)
+Mostrar/ocultar clave	Mostra/nascondi chiave
+Codificador de Video	Codificatore video
+Resolución y FPS	Risoluzione e FPS
+Temperatura y Recursos	Temperatura e risorse
+Frío 720p·30	ECO 720p·30
+Equilibrado 1080p·30	Bilanciato 1080p·30
+Máximo 1080p·60	Massimo 1080p·60
+Cámara 720p@30, captura máx 30 FPS, preview y navegador 15 FPS	Fotocamera 720p@30, cattura max 30 FPS, anteprima e browser 15 FPS
+Interfaz predeterminada al abrir OBS (deslizá o tocá)	Interfaccia predefinita all’avvio (scorri o tocca)
+Ir a Flutter	Vai a Flutter
+Ir a Qt	Vai a Qt
+Interfaz móvil Kotlin	Interfaccia mobile Kotlin
+Interfaz móvil Flutter completa	Interfaccia mobile Flutter completa
+Cambiar interfaz de OBS	Cambia interfaccia OBS
+Deslizá el selector o elegí una interfaz (comparten escenas y ajustes)	Scorri il selettore o scegli un’interfaccia (scene e impostazioni condivise)
+Seguir en Compose KMP (Actual)	Resta in Compose KMP (attuale)
+Cambiar ahora a ${pickedOption.fullTitle}	Passa ora a ${pickedOption.fullTitle}
+Acceso directo (1 toque)	Accesso rapido (1 tocco)
+Escena activa: ${state.activeScene}	Scena attiva: ${state.activeScene}
+No se pudieron leer las colecciones.	Impossibile leggere le raccolte.
+No se pudo completar la operación.	Impossibile completare l’operazione.
+Renombrar ${collection.name}	Rinomina ${collection.name}
+Plantilla: 	Modello: 
+Nueva colección	Nuova raccolta
+Guardar nombre	Salva nome
+Cancelar edición	Annulla modifica
+Centrar balance	Centra bilanciamento
+Sincronía: $sync ms	Sincronia: $sync ms
+Pistas de salida	Tracce di uscita
+Esta fuente no tiene pistas de salida seleccionadas.	Nessuna traccia di uscita selezionata per questa sorgente.
+No se pudieron guardar los ajustes.	Impossibile salvare le impostazioni.
+Requiere una fuente VTuber activa. Las expresiones disponibles dependen del modelo.	Richiede una sorgente VTuber attiva. Le espressioni disponibili dipendono dal modello.
+Primer plano	Primo piano
+Seleccioná una o varias plataformas para transmitir en simultáneo (sincronizado con Flutter y Escritorio):	Seleziona una o più piattaforme per trasmettere in simultanea (sincronizzato con Flutter e Desktop):
+Clave ✓	Chiave ✓
+Sin clave	Nessuna chiave
+Principal · ${friendlyPlatformLabel(cfg.platform)}	Principale · ${friendlyPlatformLabel(cfg.platform)}
+Seleccioná al menos un destino inactivo para transmitir.	Seleziona almeno una destinazione inattiva per la diretta.
+Emisión principal guardada	Diretta principale salvata
+Destino eliminado	Destinazione eliminata
+Destino '$name' guardado	Destinazione '$name' salvata
+No se pudo guardar el destino	Impossibile salvare la destinazione
+Salida Vertical 9:16 guardada	Uscita verticale 9:16 salvata
+No se pudo guardar Vertical 9:16	Impossibile salvare verticale 9:16
+Ingresá la URL del servidor RTMP/RTMPS/SRT.	Inserisci l’URL del server RTMP/RTMPS/SRT.
+Elegí una plataforma (rellena servidor automáticamente):	Scegli una piattaforma (compila il server automaticamente):
+Nombre (ej. YouTube, Facebook, Twitch, Kick)	Nome (es. YouTube, Facebook, Twitch, Kick)
+Ingresá la URL del servidor RTMP/RTMPS.	Inserisci l’URL del server RTMP/RTMPS.
+Preset rápido:	Preset rapido:
+Resolución 9:16	Risoluzione 9:16
+Nuevo panel personalizado	Nuovo pannello personalizzato
+Título (ej. YouTube Studio / Chat)	Titolo (es. YouTube Studio / Chat)
+Modo Escritorio (recomendado)	Modalità Desktop (consigliata)
+Panel guardado	Pannello salvato
+Añadir panel	Aggiungi pannello
+Agrega paneles de YouTube Studio, Twitch, Kick o StreamElements aquí sin tapar el Programa.	Aggiungi pannelli YouTube Studio, Twitch, Kick o StreamElements senza coprire il Programma.
+Añadir Panel Web	Aggiungi pannello web
+Logotipos en esquina (Moscas)	Loghi in sovrimpressione
+Oculta en Programa	Nascosto in Programma
+Elegir imagen o video (PNG/GIF/MP4)	Scegli immagine o video (PNG/GIF/MP4)
+Fuente OBS: $sourceName	Sorgente OBS: $sourceName
+Esquinas rápidas	Angoli rapidi
+Sup Izq	Alto sin.
+Sup Der	Alto des.
+Inf Izq	Basso sin.
+Inf Der	Basso des.
+Posición X: ${x.roundToInt()}%  ·  Y: ${y.roundToInt()}%	Posizione X: ${x.roundToInt()}%  ·  Y: ${y.roundToInt()}%
+Tamaño Ancho: ${w.roundToInt()}%  ·  Alto: ${h.roundToInt()}%	Dimensione larghezza: ${w.roundToInt()}%  ·  altezza: ${h.roundToInt()}%
+Mosca ${slot.index + 1} guardada	Logo ${slot.index + 1} salvato
+No se pudo aplicar la Mosca	Impossibile applicare il logo
+Recortar · ${source.name}	Ritaglia · ${source.name}
+Borde: ${labels[edge]}	Bordo: ${labels[edge]}
+Propiedades de fuente	Proprietà sorgente
+Filtro en $sourceName	Filtro su $sourceName
+Esta fuente no expone propiedades editables.	Questa sorgente non offre proprietà modificabili.
+Seleccionar...	Seleziona...
+Cargando...	Caricamento...
+Elegir archivo	Scegli file
+Archivo actual: $currentBasename	File corrente: $currentBasename
+Tocá 'Elegir archivo' o pegá una ruta	Tocca 'Scegli file' o incolla un percorso
+Añadir filtro de Audio a $sourceName	Aggiungi filtro audio a $sourceName
+Añadir filtro de Video a $sourceName	Aggiungi filtro video a $sourceName
+Filtros: $sourceName	Filtri: $sourceName
+Filtros de Video (${videoFilters.size})	Filtri video (${videoFilters.size})
+Filtros de Audio (${audioFilters.size})	Filtri audio (${audioFilters.size})
+Sin filtros de audio en esta fuente. Pulsa Añadir para agregar Compresor, Puerta anti-ruido, Ganancia, etc.	Nessun filtro audio in questa sorgente. Tocca Aggiungi per compressore, noise gate, guadagno ecc.
+Sin filtros de video en esta fuente. Pulsa Añadir para agregar Bordes, Máscara, Color, Fondo, etc.	Nessun filtro video in questa sorgente. Tocca Aggiungi per bordi, maschera, colore, sfondo ecc.
+¡INICIAMOS!	INIZIAMO!
+No disponible en esta plataforma	Non disponibile su questa piattaforma
+Motor no listo	Motore non pronto
+Esperá a que terminen las exportaciones antes de cambiar el controlador gráfico.	Attendi la fine delle esportazioni prima di cambiare il driver grafico.
+Detené las salidas y esperá las operaciones pendientes antes de cambiar el controlador gráfico.	Interrompi le uscite e attendi le operazioni in corso prima di cambiare il driver grafico.
+No se pudo leer el controlador anterior.	Impossibile leggere il driver precedente.
+ No se pudo restaurar la selección anterior: 	 Impossibile ripristinare la selezione precedente: 
+ No se pudo restaurar la selección anterior: $rollback	 Impossibile ripristinare la selezione precedente: $rollback
+Esperá a que terminen las operaciones antes de cambiar de interfaz.	Attendi la fine delle operazioni prima di cambiare interfaccia.
+Detené la transmisión o grabación antes de cambiar de interfaz.	Interrompi diretta o registrazione prima di cambiare interfaccia.
+El archivo supera el límite de 512 MiB.	Il file supera il limite di 512 MiB.
+No se pudo importar el archivo: ${t.message}	Impossibile importare il file: ${t.message}
+Datos móviles	Dati mobili
+Borrar todo	Cancella tutto
+Editar texto	Modifica testo
+Aceptar	OK
+Carpeta seleccionada (las grabaciones se exportarán automáticamente al detenerse)	Cartella selezionata (le registrazioni verranno esportate automaticamente all’arresto)
+No se pudo instalar Live2D Cubism Core: 	Impossibile installare Live2D Cubism Core: 
+Elegir Modo Móvil	Scegli modalità mobile
+Esperá a que terminen las grabaciones o exportaciones antes de cambiar de interfaz.	Attendi la fine di registrazioni o esportazioni prima di cambiare interfaccia.
+Detené las salidas y esperá las operaciones pendientes antes de cambiar de interfaz.	Interrompi le uscite e attendi le operazioni in corso prima di cambiare interfaccia.
+Esperá a que terminen las grabaciones o exportaciones antes de cambiar el controlador gráfico.	Attendi la fine di registrazioni o esportazioni prima di cambiare il driver grafico.
+No se pudo reiniciar OBS: 	Impossibile riavviare OBS: 
+Código QR de invitación	Codice QR di invito
+Código QR	Codice QR
+¡Hola! Entra a la transmisión en vivo tocando este enlace (no necesitas instalar nada):\n	Ciao! Accedi alla diretta toccando questo link (non serve installare nulla):\n
+Copiar enlace	Copia link
+Enlace copiado	Link copiato
+Compartir enlace	Condividi link
+WhatsApp / Enviar	WhatsApp / Invia
+La sesión anterior todavía no terminó. Volvé a abrir OBS.	La sessione precedente non è ancora terminata. Riapri OBS.
+La interfaz se está cerrando.	Chiusura dell’interfaccia in corso.
+Runtime NDI instalado y cargado. Cierra y vuelve a abrir las propiedades de la fuente NDI.	Runtime NDI installato e caricato. Chiudi e riapri le proprietà della sorgente NDI.
+libndi.so se instaló, pero el motor no pudo cargarlo.	libndi.so installato, ma il motore non è riuscito a caricarlo.
+Error instalando runtime NDI: 	Errore durante l’installazione del runtime NDI: 
+Ya se está cambiando la interfaz	Cambio di interfaccia già in corso
+No se pudo abrir el selector de Cubism Core.	Impossibile aprire il selettore Cubism Core.
+Selecciona live2dcubismcore.min.js, el ZIP del SDK o su paquete TGZ.	Seleziona live2dcubismcore.min.js, lo ZIP dell’SDK o il suo pacchetto TGZ.
+EN VIVO ${_state.streamSec > 0 ? formatDurationHms(_state.streamSec) : ""}	DIRETTA ${_state.streamSec > 0 ? formatDurationHms(_state.streamSec) : ""}
+PREVIA · ${_state.previewScene.isNotEmpty ? _state.previewScene : _state.activeScene}	ANTEPRIMA · ${_state.previewScene.isNotEmpty ? _state.previewScene : _state.activeScene}
+PROGRAMA · ${_state.activeScene.isNotEmpty ? _state.activeScene : "Live"}	PROGRAMMA · ${_state.activeScene.isNotEmpty ? _state.activeScene : "Live"}
+● EN VIVO ×$totalLive  ·  ● GRABANDO  ·  PANTALLA BLOQUEADA	● DIRETTA ×$totalLive  ·  ● REGISTRAZIONE  ·  SCHERMO BLOCCATO
+● EN VIVO  ·  ● GRABANDO  ·  PANTALLA BLOQUEADA	● DIRETTA  ·  ● REGISTRAZIONE  ·  SCHERMO BLOCCATO
+● EN VIVO ×$totalLive  ·  PANTALLA BLOQUEADA	● DIRETTA ×$totalLive  ·  SCHERMO BLOCCATO
+● EN VIVO  ·  PANTALLA BLOQUEADA	● DIRETTA  ·  SCHERMO BLOCCATO
+● GRABANDO  ·  PANTALLA BLOQUEADA	● REGISTRAZIONE  ·  SCHERMO BLOCCATO
+MODO DIRECTO SEGURO  ·  TOQUES BLOQUEADOS	DIRETTA SICURA  ·  TOCCHI BLOCCATI
+Batería: ${st.battery}%${st.charging ? "+" : ""}	Batteria: ${st.battery}%${st.charging ? "+" : ""}
+Temp: ${widget.state.tempC.toStringAsFixed(1)} °C · Batería: ${widget.state.battery}% · RAM: ${widget.state.ramMb} MB	Temp: ${widget.state.tempC.toStringAsFixed(1)} °C · Batteria: ${widget.state.battery}% · RAM: ${widget.state.ramMb} MB
+EN VIVO ${formatDurationHms(st.streamSec)}	DIRETTA ${formatDurationHms(st.streamSec)}
+EN VIVO · ${formatDurationHms(s.streamSec)}	DIRETTA · ${formatDurationHms(s.streamSec)}
+ESCENAS (${state.scenes.length})	SCENE (${state.scenes.length})
+LOCAL	CASA
+VISITA	OSPITE
+Panel	Pannello
+Neutral	Neutro
+Cámara (Android)	Fotocamera (Android)
+Micrófono (Android)	Microfono (Android)
+Pantalla (Android)	Schermo (Android)
+Audio interno (Android)	Audio interno (Android)
+Cámara / Capturadora USB (UVC)	Fotocamera / Acquisizione USB (UVC)
+Vista Previa OBS PC	Anteprima OBS PC
+Fuente OBS PC	Sorgente OBS PC
+Autorizar captura de pantalla	Autorizza cattura schermo
+Predeterminado (Interfaz USB o Micrófono del celular)	Predefinito (interfaccia USB o microfono del dispositivo)
+Micrófono del celular (integrado)	Microfono del dispositivo (integrato)
+Predeterminado (automático)	Predefinito (automatico)
+Cámara frontal	Fotocamera anteriore
+Cámara trasera	Fotocamera posteriore
+Captura activa	Cattura attiva
+Mantener autorización de captura durante la sesión	Mantieni autorizzazione di cattura durante la sessione
+Al ocultar la fuente se pausa el vídeo. Android mantiene el indicador hasta que detengas la captura.	Nascondendo la sorgente si sospende il video. Android mantiene l’indicatore fino all’arresto della cattura.
+Capturar audio de la pantalla (control independiente en Mezclador)	Acquisisci audio dello schermo (controllo indipendente nel mixer)
+Resolucion maxima de pantalla	Risoluzione massima dello schermo
+1080p (Full HD nitido · GPU zero-copy)	1080p (Full HD nitido · GPU zero-copy)
+720p (HD · Menor consumo)	720p (HD · consumo ridotto)
+Ajustar al lienzo horizontal (solo si no la moviste)	Adatta al quadro orizzontale (solo se non spostato)
+Modo de ajuste horizontal	Modalità di adattamento orizzontale
+Ajustar completo (sin recortar)	Adatta interamente (senza ritagliare)
+Rellenar pantalla horizontal	Riempi schermo orizzontale
+Calidad / Resolucion de camara	Qualità / Risoluzione fotocamera
+480p (SD - Menor CPU / USB)	480p (SD - minore carico CPU / USB)
+720p (HD - Recomendada)	720p (HD - consigliata)
+1440p / 4K (Maxima disponible)	1440p / 4K (massima disponibile)
+FPS de camara	FPS fotocamera
+30 fps (Estandar · mejor en poca luz)	30 fps (standard · migliore con poca luce)
+60 fps (Fluido · si el sensor soporta)	60 fps (fluido · se supportato dal sensore)
+Seguir orientación del teléfono	Segui orientamento del dispositivo
+Gira la imagen de la cámara al girar el teléfono. Desactívalo para mantenerla horizontal.	Ruota l’immagine della fotocamera quando ruoti il dispositivo. Disattiva per mantenerla orizzontale.
+Estabilizacion de video (EIS / OIS)	Stabilizzazione video (EIS / OIS)
+Bloquear exposicion automatica (AE Lock)	Blocca esposizione automatica (AE Lock)
+Linterna / Flash continuo (camara trasera)	Torcia / flash continuo (fotocamera posteriore)
+Compensación automática (EV)	Compensazione automatica (EV)
+Enfoque (−1 automático, 0 infinito)	Messa a fuoco (−1 automatica, 0 infinito)
+Exposición manual (si la cámara lo admite)	Esposizione manuale (se supportata dalla fotocamera)
+Tiempo de exposición	Tempo di esposizione
+Sensibilidad ISO	Sensibilità ISO
+Balance de blancos	Bilanciamento del bianco
+Automático	Automatico
+Incandescente	Incandescente
+Fluorescente	Fluorescente
+Luz de día	Luce diurna
+Nublado	Nuvoloso
+Sombra	Ombra
+La grabación sigue cerrándose. Esperá antes de salir o volver a grabar.	La registrazione è ancora in fase di chiusura. Attendi prima di uscire o registrare di nuovo.
+La grabación falló. Se conservó el archivo privado para recuperarlo.	Registrazione non riuscita. Il file privato è stato conservato per il recupero.
+Configura el servidor y clave en Emisión antes de transmitir.	Configura server e chiave in Diretta prima di trasmettere.
+No se pudo crear el codificador de video o audio Opus para WHIP.	Impossibile creare il codificatore video o audio Opus per WHIP.
+No se pudo crear el codificador hardware de video/audio.	Impossibile creare il codificatore hardware video/audio.
+No se pudo crear la salida de transmisión.	Impossibile creare l’uscita di streaming.
+No se pudo conectar con el servidor de transmisión.	Impossibile connettersi al server di streaming.
+Espacio insuficiente en disco (< 150 MB) para iniciar la grabación.	Spazio su disco insufficiente (< 150 MB) per avviare la registrazione.
+No se pudo iniciar el grabador.	Impossibile avviare il registratore.
+No se pudo iniciar la grabación.	Impossibile avviare la registrazione.
+Grabación detenida por poco espacio libre en disco (< 80 MB).	Registrazione interrotta per spazio su disco insufficiente (< 80 MB).
+No se pudo aplicar la transición seleccionada.	Impossibile applicare la transizione selezionata.
+La monitorización de audio no está disponible en este dispositivo.	Il monitoraggio audio non è disponibile su questo dispositivo.
+No se pudo iniciar el búfer de repetición.	Impossibile avviare il buffer replay.
+Activa primero el búfer de repetición.	Attiva prima il buffer replay.
+Aún no hay suficientes fotogramas en el búfer.	Non ci sono ancora abbastanza fotogrammi nel buffer.
+No se pudo aplicar la Mosca en el Programa.	Impossibile applicare il logo al Programma.
+Colección no válida.	Raccolta non valida.
+Detené las salidas antes de cambiar de colección.	Interrompi le uscite prima di cambiare raccolta.
+No se pudo leer la colección seleccionada.	Impossibile leggere la raccolta selezionata.
+No se pudo guardar la selección de colección.	Impossibile salvare la raccolta selezionata.
+Ingresá un nombre válido para la colección.	Inserisci un nome valido per la raccolta.
+Detené las salidas antes de crear una colección.	Interrompi le uscite prima di creare una raccolta.
+Ya existe una colección con ese nombre.	Esiste già una raccolta con questo nome.
+No se pudo leer el tamaño del lienzo.	Impossibile leggere le dimensioni del quadro video.
+La plantilla seleccionada no está disponible.	Il modello selezionato non è disponibile.
+No se pudo guardar la colección actual.	Impossibile salvare la raccolta corrente.
+No se pudo escribir la plantilla.	Impossibile scrivere il modello.
+No se pudo guardar la nueva colección.	Impossibile salvare la nuova raccolta.
+Detené las salidas antes de renombrar la colección.	Interrompi le uscite prima di rinominare la raccolta.
+No se pudo leer la colección.	Impossibile leggere la raccolta.
+No se pudo guardar el nuevo nombre de la colección.	Impossibile salvare il nuovo nome della raccolta.
+Escena "${res['name'] ?? name}" creada	Scena "${res['name'] ?? name}" creata
+Las escenas, fuentes, mezclador de audio, modo estudio, filtros y ajustes de tu OBS de PC (${widget.connectedHost}:${widget.connectedPort}${widget.connectedVersion.isNotEmpty ? " · OBS ${widget.connectedVersion}" : ""}) están integrados directamente en esta pantalla.	Le scene, le sorgenti, il mixer audio, la modalità studio, i filtri e le impostazioni del tuo OBS su PC (${widget.connectedHost}:${widget.connectedPort}${widget.connectedVersion.isNotEmpty ? " · OBS ${widget.connectedVersion}" : ""}) sono integrati direttamente in questa schermata.
+Las escenas, fuentes, mezclador de audio, modo estudio, filtros y ajustes de tu OBS de PC (${state.pcRemoteHost}:${state.pcRemotePort}${if (state.pcObsVersion.isNotEmpty()) " · OBS ${state.pcObsVersion}" else ""}) están integrados en esta interfaz.	Le scene, le sorgenti, il mixer audio, la modalità studio, i filtri e le impostazioni di OBS su PC (${state.pcRemoteHost}:${state.pcRemotePort}${if (state.pcObsVersion.isNotEmpty()) " · OBS ${state.pcObsVersion}" else ""}) sono integrati in questa interfaccia.
+Cargando ${activeDock.title}...	Caricamento ${activeDock.title}...
+Archivo: ${filePath.substringAfterLast('/')}	File: ${filePath.substringAfterLast('/')}
+Batería: ${state.battery}%${if (state.charging) "+" else ""}	Batteria: ${state.battery}%${if (state.charging) "+" else ""}
+Formato no compatible. Extensiones válidas: ${allowedExtensions.joinToString(", ")}	Formato non compatibile. Estensioni valide: ${allowedExtensions.joinToString(", ")}

@@ -1,0 +1,175 @@
+{
+  "upstream": "https://github.com/derlis189/Obs-Studio---Android-",
+  "commit": "2f9b492aee6410dd27c18adc5567a4b91c4ce2cc",
+  "files": [
+    {
+      "path": "android/app/src/main/AndroidManifest.xml",
+      "base_sha256": "35aee258b1e6aa9f3765796c3c2bc7d14502849526a08d87f291e9526f89e1a2",
+      "modified_sha256": "8ce65ab404871499f5ebae65005570d5671ef21d8ad1c4f18482b8ea55d499a7",
+      "literal_changes": 0
+    },
+    {
+      "path": "android/app/src/main/cpp/android-sources.cpp",
+      "base_sha256": "88ad7c894da4421c1890b6e1bc72be58ee2ff06d4d7b78eca61c6d33291c1a9b",
+      "modified_sha256": "0862a24cfd8f3c0167a953d668c1ab69bdcc2323636c31561888909f244dcd4d",
+      "literal_changes": 43
+    },
+    {
+      "path": "android/app/src/main/cpp/obs-flutter-engine.cpp",
+      "base_sha256": "aaa7e45d2f103ba87d13cc9e9629a3867ce690b056521e08c78373843ad4f8f9",
+      "modified_sha256": "59544d6177cd5e656e7f77d10ca9892ac5d8815790e1568af8b9eb61f90b16e2",
+      "literal_changes": 38
+    },
+    {
+      "path": "android/app/src/main/java/org/obsandroid/port/ComposeStudioActivity.kt",
+      "base_sha256": "a2268c3e0bacdb0b854207769662a043e681a9faf8b7e0eb06c82a02b2771661",
+      "modified_sha256": "6bb577c2a18cde14a4ae13b27bf3330de5605e64b7aad7f78f1303005e990ac1",
+      "literal_changes": 20
+    },
+    {
+      "path": "android/app/src/main/java/org/obsandroid/port/FlutterStudioActivity.java",
+      "base_sha256": "45235401cd998a0a999bf41089c00ee5cf63c132b6c91061262e41860826f6b3",
+      "modified_sha256": "41598b61e1d73b0d0c54cdeb72b07f5a6ecf08c0acf27709af14c590364d1ee6",
+      "literal_changes": 16
+    },
+    {
+      "path": "android/app/src/main/java/org/obsandroid/port/ModeSwitchActivity.java",
+      "base_sha256": "8f42326ef8e819dfab2d2ee5aec160747c0ef5b013ef3d0b78e65912ebbf247d",
+      "modified_sha256": "1cb86b5f824fe9f2a037b3f9b1b3fc4484c933b5d174160064d8c75a6d6cce05",
+      "literal_changes": 1
+    },
+    {
+      "path": "android/app/src/main/java/org/obsandroid/port/QtObsActivity.java",
+      "base_sha256": "23589a8df0d18c94eb7386f5af3a3ee2247406ba77ca8c018bde519e1fe78cb7",
+      "modified_sha256": "3210570bda239a41a0a0804b6f12b4fbf0e9a8bd65ed02ed1c0a367881f210a1",
+      "literal_changes": 27
+    },
+    {
+      "path": "android/app/src/main/res/values/strings.xml",
+      "base_sha256": "548d7495d2bbe1a6f45485c7043a187d120cd1ab2a72f3c613078a2ec163a8db",
+      "modified_sha256": "1b6e26946caf62c02ae8c104296e6647955cfd7ea415bc1b2275000d76f28bba",
+      "literal_changes": 0
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/LiveGraphicsPanel.kt",
+      "base_sha256": "c763a335e03f31b5bc343ea56af736a4a03dc1afe21e74c4a4a8431693cdaa7b",
+      "modified_sha256": "6075c2d3d19da225e388541e9e082916b6ab1753b213b8d475df0262bfc960be",
+      "literal_changes": 37
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/MultistreamAndDocksPanel.kt",
+      "base_sha256": "32161acbe83d28e21dc1c0840b285c043654931147e14a1b906fff810f940d5c",
+      "modified_sha256": "cfb1d81eb720ec9a41f2884a04da7dfd6347917f0f0b2cbd02f5079c2038ba86",
+      "literal_changes": 95
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/ObsModels.kt",
+      "base_sha256": "2eb358f6b34e40bf5b27dad647100e1533340f7dd61d232375c12fed5d7d19cd",
+      "modified_sha256": "e878368501bd5ef4cbe7d964d98f9eefd31ed83dcd17b8c0e513db06a82ae361",
+      "literal_changes": 8
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/ObsStudioApp.kt",
+      "base_sha256": "7b88f9bfe1e830375398f875a5125ac3b277b79dcf440644ddff8f530429f3f0",
+      "modified_sha256": "075665c6286000c23cacb9e5a1b877d1ebc11698f5218f6d70baa5da32ebf867",
+      "literal_changes": 170
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/PcRemoteStudioDialog.kt",
+      "base_sha256": "9cf236308afa1b5c435bac3de21b7bc6f1cf1de92a75cc49d1e3d7cec8d3686b",
+      "modified_sha256": "bfa6af55b357536582ceea3ef690e7825c3c63782489cf2ff54dd01ba8821ec6",
+      "literal_changes": 16
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/PropertyInspector.kt",
+      "base_sha256": "275ba2d7ba54437195ecac8d0aeb33e0ae50ae17d123b9201201ef5e49e4f38e",
+      "modified_sha256": "c7b7e4b19f96fdad118a76a6644e76e3f639f3d52fe45f4bc74f1c365caa3c14",
+      "literal_changes": 30
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/SourceCropSheet.kt",
+      "base_sha256": "c397388acb117c62557249e064ec632851f93d026112336c8029947689983add",
+      "modified_sha256": "b892fa63347e793f4ba08c7d9e5810e42e913139f750083c0a6d7dac8374e441",
+      "literal_changes": 16
+    },
+    {
+      "path": "android/compose-studio/src/commonMain/kotlin/org/obsandroid/kmp/StudioEditors.kt",
+      "base_sha256": "3da306d1f27e062657ddfc2c962491aeac5c54134890d61c082cf786726e5e4d",
+      "modified_sha256": "8242b0d289f10d2f767653464c6ab5f9dc304421600bf16546f238a2fe3d70c4",
+      "literal_changes": 37
+    },
+    {
+      "path": "flutter_ui/lib/main.dart",
+      "base_sha256": "ba590db9cb298c61ecb16780abeefb32900148f38e311431f29d622984d7c426",
+      "modified_sha256": "a4d9aa932102a29930a7310e1d383fa87cb56ba160a959d4ca0899616343ce20",
+      "literal_changes": 236
+    },
+    {
+      "path": "flutter_ui/lib/services/obs_bridge.dart",
+      "base_sha256": "6376afd4f7b0bcb59c37a6fb9dbb94791f6a69c2c35a29bf20e9173df97d0689",
+      "modified_sha256": "98c0221a20bff2de09a999e96c1f99d9395efb2d6350bfdc86fb4c0a3859f132",
+      "literal_changes": 8
+    },
+    {
+      "path": "flutter_ui/lib/services/stream_platforms.dart",
+      "base_sha256": "de5346806f1b211181326000bf78021b4d5a762cb81875df73f023d0b426ab60",
+      "modified_sha256": "96ff0492b2311eda03eb0d5113c6af8e03f4589ad09696bc960dacd828f5abb3",
+      "literal_changes": 1
+    },
+    {
+      "path": "flutter_ui/lib/widgets/director_deck_sheet.dart",
+      "base_sha256": "f4d88eab4e005ca72543d269491a7eec5e2f0125545cfbbe2fdb660d44991518",
+      "modified_sha256": "e860cb15a85478f126912d725d3e53b2892c5ce49c5e4fefe3a8c343c8537413",
+      "literal_changes": 14
+    },
+    {
+      "path": "flutter_ui/lib/widgets/live_graphics_panel.dart",
+      "base_sha256": "fabdd7da00754908c07336ff6ec0cbf5bdf4156e96322485180922038598eb38",
+      "modified_sha256": "c8b7803fdb0c3889cf6baf29755f8868afa3d1c317f747c0b5c55e0b8b81894f",
+      "literal_changes": 62
+    },
+    {
+      "path": "flutter_ui/lib/widgets/pc_remote_studio_screen.dart",
+      "base_sha256": "8379213e1b39ac7b4f89534466d63b55937d98e85eabb727633fbcc5453501c2",
+      "modified_sha256": "f18b953742292dbc7a5fc5ca4727230f6e720ec8a93aff6c192f36e15a8929da",
+      "literal_changes": 13
+    },
+    {
+      "path": "flutter_ui/lib/widgets/studio_pro_widgets.dart",
+      "base_sha256": "e12748e287a11407c34aa1f29e71aa74bbf79df94c3b4a0d05bd6cde5731e456",
+      "modified_sha256": "79e4c4bec6543c2ba15f52680f32c36f764fe2573536788b581434e4196dc4a4",
+      "literal_changes": 64
+    },
+    {
+      "path": "flutter_ui/lib/widgets/studio_sheets.dart",
+      "base_sha256": "a4cb8ea266737f1f67f126b7006b9812ec6fdf27ba5bbc3f45b78eed982226e2",
+      "modified_sha256": "c83ab12f4e12630cf0fcfdc99f741e095fbd5e244f1dcc232a4ea949d74a058a",
+      "literal_changes": 60
+    },
+    {
+      "path": "flutter_ui/lib/widgets/text_prompt_dialog.dart",
+      "base_sha256": "9cec3807451a803f28183452d8ba764e40367d006b52b55bef5adb9301ab8efc",
+      "modified_sha256": "65e35ffb817bb52aec78e5789701dfce3ebe95a8231913562fbbff7ba27bf1c3",
+      "literal_changes": 1
+    },
+    {
+      "path": "flutter_ui/lib/widgets/touch_crop_editor.dart",
+      "base_sha256": "c35e3f9c29088a8c802cecd8041f78aade15920e2d812d8a38d0b113a8b04e77",
+      "modified_sha256": "833c1fa78d9e1056e62f63f2c9a1fce2152a3a00b9c57961019a72df28f49a48",
+      "literal_changes": 18
+    },
+    {
+      "path": "flutter_ui/pubspec.yaml",
+      "base_sha256": "fd02aca6979ff9811f8626d4a7f862349cd522c28ddbb28f6af3ab4c750744d5",
+      "modified_sha256": "e306ba14907d886a6a1020433923f701894b31802f2214fda2600f166f78364f",
+      "literal_changes": 0
+    },
+    {
+      "path": "flutter_ui/test/touch_crop_editor_test.dart",
+      "base_sha256": "0b5b987d607a299ee0f73aa15d6f3c74a7956a4e3425345a6d49b40d02c6ad5e",
+      "modified_sha256": "1855d7f2426828a04c01f33167b8985fe3da48ddca1904bec64ef4fa39917a07",
+      "literal_changes": 16
+    }
+  ],
+  "literal_changes": 1047
+}
