@@ -33,5 +33,40 @@ def main():
     for f in M['files']:
         if digest(root/f['path'])!=f['modified_sha256']:
             sys.exit('Verifica post-applicazione non riuscita: '+f['path'])
+    # Correzione layout IT: conserva transizione e quattro pulsanti nelle larghezze ridotte.
+    ui=root/'flutter_ui/lib/main.dart'
+    data=ui.read_bytes()
+    old=b"""          Text(
+            'Loghi in sovrimpressione',
+            style: TextStyle(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w700,
+              color: _p.textMuted,
+            ),
+          ),
+          const SizedBox(width: 6),"""
+    new=b"""          Flexible(
+            child: Tooltip(
+              message: 'Loghi in sovrimpressione',
+              child: Text(
+                'Loghi',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w700,
+                  color: _p.textMuted,
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(width: 6),"""
+    if data.count(old)!=1:
+        sys.exit('Frammento layout non corrispondente.')
+    corrected=data.replace(old,new,1)
+    if hashlib.sha256(corrected).hexdigest()!='3a90e06880427cf55cd3d8e0c534e77a51c7efc716a45e9033764222d1503d11':
+        sys.exit('Verifica correzione layout fallita.')
+    ui.write_bytes(corrected)
+    print('Correzione layout loghi verificata.')
     print(f"Traduzione applicata e verificata: {len(M['files'])} file, {M['literal_changes']} occorrenze.")
 if __name__=='__main__': main()
