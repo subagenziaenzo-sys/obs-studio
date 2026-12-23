@@ -72,8 +72,28 @@ jobs:
           ./scripts/build-frontend-dependencies.ps1
           ./scripts/build-srt.ps1
           ./scripts/build-vlc-dependencies.ps1
+          # Il modulo OBS WebRTC richiede LibDataChannel 0.20 o successivo.
+          $rtcSource = 'upstream/deps/libdatachannel'
+          if (!(Test-Path -LiteralPath $rtcSource)) {
+            git clone --depth 1 --branch v0.22.6 --recurse-submodules --shallow-submodules https://github.com/paullouisageneau/libdatachannel.git $rtcSource
+            if ($LASTEXITCODE) { throw 'Clone LibDataChannel fallito' }
+          }
+          $rtcCommit = git -C $rtcSource rev-parse HEAD
+          if ($LASTEXITCODE -or $rtcCommit -ne '0d6adc021953d7263fd4503482ea7bde33553724') { throw 'Revisione LibDataChannel non corrispondente' }
+          ./scripts/build-webrtc-dependencies.ps1
+          $rtcLicense = 'android/app/src/main/assets/licenses/libdatachannel'
+          New-Item -ItemType Directory -Force -Path $rtcLicense | Out-Null
+          Copy-Item -LiteralPath "$rtcSource/LICENSE" -Destination "$rtcLicense/LICENSE" -Force
           ./scripts/prepare-source.ps1
-          ./scripts/build-libobs.ps1 -Frontend
+          try {
+            ./scripts/build-libobs.ps1 -Frontend
+          } catch {
+            Get-ChildItem -Path out/phase7/logs -Filter 'libobs-*.log' -ErrorAction SilentlyContinue | ForEach-Object {
+              Write-Host "=== $($_.Name) ==="
+              Get-Content -LiteralPath $_.FullName -Tail 100 | Out-Host
+            }
+            throw
+          }
       - name: Test nativi e APK
         working-directory: port
         run: |
