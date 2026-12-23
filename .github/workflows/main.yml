@@ -81,6 +81,21 @@ jobs:
           $rtcCommit = git -C $rtcSource rev-parse HEAD
           if ($LASTEXITCODE -or $rtcCommit -ne '0d6adc021953d7263fd4503482ea7bde33553724') { throw 'Revisione LibDataChannel non corrispondente' }
           ./scripts/build-webrtc-dependencies.ps1
+          # LibDataChannel esporta MbedTLS::MbedTLS; il pacchetto ufficiale esporta MbedTLS::mbedtls.
+          $rtcCfg = 'out/deps/arm64-v8a/lib/cmake/LibDataChannel/LibDataChannelConfig.cmake'
+          $rtcCfgContent = Get-Content -LiteralPath $rtcCfg -Raw
+          $rtcImport = 'include("${CMAKE_CURRENT_LIST_DIR}/LibDataChannelTargets.cmake")'
+          if (!$rtcCfgContent.Contains($rtcImport)) { throw 'Config LibDataChannel non corrispondente' }
+          $rtcDependency = @(
+            'include(CMakeFindDependencyMacro)',
+            'find_dependency(MbedTLS CONFIG)',
+            'if(NOT TARGET MbedTLS::MbedTLS)',
+            '  add_library(MbedTLS::MbedTLS ALIAS MbedTLS::mbedtls)',
+            'endif()',
+            $rtcImport
+          ) -join "`n"
+          $rtcCfgContent.Replace($rtcImport, $rtcDependency) | Set-Content -LiteralPath $rtcCfg -Encoding utf8NoBOM
+          Write-Host 'Import MbedTLS per LibDataChannel configurato.'
           $rtcLicense = 'android/app/src/main/assets/licenses/libdatachannel'
           New-Item -ItemType Directory -Force -Path $rtcLicense | Out-Null
           Copy-Item -LiteralPath "$rtcSource/LICENSE" -Destination "$rtcLicense/LICENSE" -Force
